@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Halter">
+  <rect width="512" height="512" fill="#0b0d10"/>
+  <g fill="#a3e635">
+    <rect x="118" y="236" width="276" height="40" rx="16"/>
+    <rect x="126" y="206" width="42" height="100" rx="14"/>
+    <rect x="344" y="206" width="42" height="100" rx="14"/>
+  </g>
+  <g fill="#84cc16">
+    <rect x="74" y="176" width="46" height="160" rx="18"/>
+    <rect x="392" y="176" width="46" height="160" rx="18"/>
+  </g>
+</svg>
